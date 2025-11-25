@@ -1,0 +1,1 @@
+export const BASE_URL = 'http://123.111.17.25:8080/api/auth/login';

@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SW_chatbot",
+    "slug": "SW_chatbot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.jinyoki.swchatbot",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      
+
+      },
+ "softwareKeyboardLayoutMode": "resize"   
+    },
+    
+    "web": {
+      "favicon": "./assets/SW_logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5f993409-c612-4b2d-9f39-2c5d9c18aa65"
+      }
+    },
+    "owner": "jinyoki"
+  }
+}
